@@ -33,6 +33,17 @@ events:
     slides:
       name: "Slide Deck"
       link: "https://docs.google.com/presentation/d/e/2PACX-1vSdlH39PXmdtPllDaRUXFv-j1o-AfNE_LloO4OrmVJSI3sAKk_ZlcCvKMFXxmO0CGNRIpEgcKVQBYMy/pub?start=false&loop=false&delayms=3000"
+  - name: "DevFest ZamPen 2026: Build, Secure, Scale"
+    organizer: "GDG Zamboanga"
+    date: 2026-12-01
+    location: "Zamboanga City, Philippines"
+    attendees: 0
+    url:
+      name: "Event Page"
+      link: "https://gdg.community.dev/events/details/google-gdg-zamboanga-presents-devfest-zampen-2026-build-secure-scale-developers-and-builders-in-the-agentic-era-1/"
+    slides:
+      name: "Slide Deck"
+      link: ""
 
 # Links for the Portfolio Site
 resources:
