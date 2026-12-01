@@ -77,9 +77,6 @@ nav:
           - 2023/building-quickly-in-google-cloud.md
           - 2023/securing-ci-cd-pipelines.md
           - 2023/application-integration.md
-  - Codelabs:
-      - codelabs/index.md
-      - codelabs/adk-agent-skills.md
   - Categories: categories.md
 
 plugins:

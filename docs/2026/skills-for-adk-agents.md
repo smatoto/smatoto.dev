@@ -48,8 +48,8 @@ events:
 # Links for the Portfolio Site
 resources:
   codelab:
-    name: "Codelab"
-    link: "https://smatoto.dev/codelabs/adk-agent-skills/"
+    name: "Workshop"
+    link: "https://workshops.smatoto.dev/adk-agent-skills/#0"
   github:
     name: "GitHub Repository"
     link: ""
