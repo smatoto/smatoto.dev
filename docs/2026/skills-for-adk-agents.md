@@ -43,7 +43,7 @@ events:
       link: "https://gdg.community.dev/events/details/google-gdg-zamboanga-presents-devfest-zampen-2026-build-secure-scale-developers-and-builders-in-the-agentic-era-1/"
     slides:
       name: "Slide Deck"
-      link: ""
+      link: "https://docs.google.com/presentation/d/e/2PACX-1vQXzTnxdOnk77Gv4qaE62zWFLSMHmnl-nz299VKFgwcY2FPhSiYK45tDPf8_fm1X8QQNfvMzw0c_9n9/pub?start=false&loop=false&delayms=3000"
 
 # Links for the Portfolio Site
 resources:
