@@ -36,8 +36,8 @@ events:
   - name: "DevFest Bacolod 2026: Professional Network Day"
     organizer: "GDG Bacolod"
     date: 2026-11-28
-    location: "Bacolod, Philippines"
-    attendees: 0
+    location: "Negros Women for Tomorrow Foundation (NWTF) Head Office, Bacolod City, Philippines"
+    attendees: 93
     url:
       name: "Event Page"
       link: "https://gdg.community.dev/events/details/google-gdg-bacolod-presents-devfest-bacolod-2026-professional-network-day/"
